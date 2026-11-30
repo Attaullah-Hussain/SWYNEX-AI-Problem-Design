@@ -50,17 +50,7 @@ Manually identifying these messages can be difficult. This project proposes an A
 - F1-score
 - Confusion Matrix
 
-## Project Structure
 
-```text
-SWYNEX-AI-Problem-Design/
-│
-├── docs/
-├── data/
-├── notebooks/
-├── src/
-├── images/
-└── README.md
 ```
 
 ## Project Status
