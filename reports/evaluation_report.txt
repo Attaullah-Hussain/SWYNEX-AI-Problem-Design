@@ -1,0 +1,25 @@
+AI SMS SPAM DETECTOR - MODEL EVALUATION
+==================================================
+
+Total records: 5169
+Test records: 1034
+Accuracy: 96.71%
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+         ham       0.96      1.00      0.98       903
+        spam       1.00      0.74      0.85       131
+
+    accuracy                           0.97      1034
+   macro avg       0.98      0.87      0.92      1034
+weighted avg       0.97      0.97      0.96      1034
+
+CONFUSION MATRIX
+Labels: ham, spam
+[[903   0]
+ [ 34  97]]
+
+FAILURE CASE SUMMARY
+Correct predictions: 1000
+Incorrect predictions: 34
